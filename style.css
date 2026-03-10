@@ -1,0 +1,40 @@
+body {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  /* gap: 20px; */
+  
+}
+.gridContainer {
+  border: 2px solid black; 
+  display: flex;
+  flex-wrap: wrap;
+  width: 500px;
+  height: 500px;
+  
+  
+  
+}
+.gridItem {
+  box-sizing: border-box;
+  border: 1px solid #e0e0e0;
+  /* opacity: 0.2; */
+}
+
+.btnsContainer {
+  display: flex;
+  gap: 10px;
+  
+}
+
+.btns {
+  padding: 7px 10px;
+  border-radius: 5px;
+  border: 1px solid black;
+  font-size: 14px;
+  color: black;  
+}
+
